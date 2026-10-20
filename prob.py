@@ -5,6 +5,8 @@
 #     count+=1
 #     print("digits in given number: ",count)
 
+
+
 # n=int(input("enter the num: "))
 # while n!=0:
 #     di=n%10
@@ -20,6 +22,8 @@
 #             rev=rev*10+digit
 #             x=x//10
 #             return temp==rev
+
+
 
 # replace
 # strip
@@ -46,6 +50,8 @@
 # #print(a.strip('*'))
 # print(a.find("my"))
 
+
+
 #create a list of 10 no's print the sum of last 4 elements of the list find out the diff bet max and min element of the list
 #insert a no in a list a 6th position this no must be 1/3 of no stored at 4th position
 
@@ -55,14 +61,22 @@
 #     sum=sum+i
 # print("sum of last 4 digits: ",sum) 
 
+
+
+
 # a=[2,3,5,6,17,3,8,9,1,8]
 # diff=max(a)-min(a)
 # print("diff bet max and min in a: ", diff)
+
+
 
 # a[4]=17
 # num=17//3
 # a.insert(5,num)
 # print(a)
+
+
+
 
 #conditional statements
 # a={
@@ -78,6 +92,9 @@
 #         name=name.replace(vowel,'x')
 # print(name)    
     
+
+
+
         
 
 #create a list of no and strings accept the values from user separate the list from the max no display the names in a sorted desc order

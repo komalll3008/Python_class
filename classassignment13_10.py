@@ -9,6 +9,7 @@
 # print('total no of vowels:',count)
 
 
+
 #read all lines from a file into a list .print a total no of lines and display the 2nd and 4th line
 
 # f = open("abc.txt", "r")
