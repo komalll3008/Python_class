@@ -36,3 +36,44 @@ print("Sum:", np.sum(arr))
 print("Mean:", np.mean(arr))
 print("Median:", np.median(arr))
 print("Standard Deviation:", np.std(arr))
+
+
+
+
+
+
+
+
+# Program 2: Matrix operations using NumPy
+
+import numpy as np
+
+a = np.array([[1, 2], [3, 4]])
+b = np.array([[5, 6], [7, 8]])
+
+print("Matrix A:")
+print(a)
+
+print("Matrix B:")
+print(b)
+
+print("Addition:")
+print(a + b)
+
+print("Subtraction:")
+print(a - b)
+
+print("Multiplication:")
+print(a * b)
+
+print("Matrix Multiplication:")
+print(np.dot(a, b))
+
+print("Transpose of A:")
+print(np.transpose(a))
+
+print("Determinant of A:")
+print(np.linalg.det(a))
+
+print("Inverse of A:")
+print(np.linalg.inv(a))
